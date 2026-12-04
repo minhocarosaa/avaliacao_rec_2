@@ -30,17 +30,22 @@ public class ControleFinanceiro {
             System.out.println("6 - Sair");
             System.out.print("Escolha uma opção: ");
             opcao = scanner.nextInt();
-            scanner.nextLine(); // Limpa o ENTER do teclado
-
+            scanner.nextLine();
             switch (opcao) {
                 case 1:
                     System.out.print("Valor da receita: R$ ");
                     double valorReceita = scanner.nextDouble();
-                    scanner.nextLine(); // Limpa o ENTER do teclado
+                    scanner.nextLine();
 
-                    // Arrume 1: Verifique se 'valorReceita' é menor ou igual a zero.
-                        // Se for, mostre uma mensagem de erro.
-                        // Senão, some 'valorReceita' nas variáveis 'saldo' e 'totalReceitas' e avise que deu certo.
+                    if (valorReceita <=0)    {
+                    System.out.println ("sem saldo")
+                
+                }else{
+                valorReceita= saldo + Aototal==igual 
+                System.out.println (saldo indisponivel);
+
+
+
 
                     break;
 
